@@ -26,4 +26,4 @@ When you will start your preparation you will get guarantee for your success at 
 
 # **Download Smart PDF Guide**
 
-You are not charged high price for Veritas VCS-279 Practice Test Dumps because it is our mission to provide this useful guide to every IT student. You can check  demo version of this material from RealExamDumps. You will not see any unconcerned information in this package. By working through this guide, you are supposed to pass your exam at the first attempt. Don’t forget to contact us at info@realexamdumps.com in case of any queries.
+You are not charged high price for Veritas VCS-279 Practice Test Dumps because it is our mission to provide this useful guide to every IT student. You can check  demo version of this material from RealExamDumps. You will not see any unconcerned information in this package. By working through this guide, you are supposed to pass your exam at the first attempt. Don’t forget to contact us at [info@realexamdumps.com](https://www.realexamdumps.com) in case of any queries.
