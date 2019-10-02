@@ -8,7 +8,7 @@ There is no chance of mistake because this stuff has been composed and compiled 
 
 **Q&A format** 
 
-**[MB-230 Dumps PDF](https://microsoft-mb-320-dumps-questions.blogspot.com/)** is formatted in questions and answers series. You will read questions about every topic and concept with a scholarly answer. The answers are very simply and presented in limpid style. Experts have deemed this teaching style helpful for students. Students can better grab information and keep in their memory. 
+**[MB-230 Dumps PDF](https://microsoft-mb-230-dumps-pdf.blogspot.com/)** is formatted in questions and answers series. You will read questions about every topic and concept with a scholarly answer. The answers are very simply and presented in limpid style. Experts have deemed this teaching style helpful for students. Students can better grab information and keep in their memory. 
 
 **Concise details about contents**
 
