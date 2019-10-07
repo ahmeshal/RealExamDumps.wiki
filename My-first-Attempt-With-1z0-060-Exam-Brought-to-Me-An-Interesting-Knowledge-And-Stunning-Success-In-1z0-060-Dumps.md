@@ -26,6 +26,6 @@ When you buy 1z0-060  and start your preparation with sure-fire success you will
 
 The more you practice the more closer you come to success. It is made sure that the candidates find time to use our online practice test after getting knowledge from **[1z0-060 Dumps Q&A](https://www.realexamdumps.com/opn-certified-specialist-test.html)** . It will truly help them achieve possible higher grades in their final exam. It is really important to practice for clear the concepts. Through practice, you can easily get rid of all the mistakes. 
 
-** Download original Dumps in a split second** 
+**Download original Dumps in a split second** 
 
 Now after knowing the real value of 1z0-060 Study  Guide you can download demo questions free of cost first and then the original PDF file with complete package. You can buy short guide from RealExamDumps.com and can choose the most suitable method of payment for you. If you have any further queries regarding material or exam, you can contact us at (info@realexamdumps.com). Our service representatives are always quick to respond to your queries. It is the right time to take a step towards your guaranteed success. 
